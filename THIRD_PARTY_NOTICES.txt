@@ -1,0 +1,5 @@
+Three.js 0.187.0
+Upstream: https://github.com/mrdoob/three.js
+Upstream release: https://github.com/mrdoob/three.js/releases/tag/r187
+License: MIT
+Source: three-r187/three.module.js (byte-identical to official npm package three@0.187.0 build/three.module.js)
