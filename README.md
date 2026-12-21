@@ -12,3 +12,7 @@ This repository contains only the upstream Three.js public library source used b
 - The included ES module is readable upstream source; it has not been minified, encrypted, or obfuscated here. It contains no DanDao game business logic.
 
 The upstream project and release remain maintained by the Three.js authors. This repository is a disclosure mirror only and does not claim ownership of Three.js.
+
+## Complete verified build-input inventory (1.0.3)
+
+The nine upstream Three.js r187 JavaScript inputs recorded by the WeChat candidate build are preserved byte-for-byte under three-r187/build and three-r187/examples. RUNTIME-INPUTS.sha256 records the verified SHA-256 inventory. The canonical full source and dependencies remain in the upstream r187 release. These files are unmodified upstream code with original comments, not game business logic. The separate game delivery bundle is optimized/minified and is not represented as identical to these source files.
